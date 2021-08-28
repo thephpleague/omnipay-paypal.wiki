@@ -24,12 +24,12 @@ $response = $gateway->binLookup($options)->send();
 
 if ($response->isSuccessful()) {
 
-	/** @var \Omnipay\Ipara\Models\BinLookupResponseModel $data */
-	$data = $response->getData();
+    /** @var \Omnipay\Ipara\Models\BinLookupResponseModel $data */
+    $data = $response->getData();
 
 }else {
 
-	echo $response->getMessage();
+    echo $response->getMessage();
 
 }
 ```
